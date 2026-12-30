@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.DS_Store
+# Held locally until the custom domain is connected
+/CNAME
