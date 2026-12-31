@@ -108,3 +108,16 @@ html, body { background: #000 !important; margin: 0; }
 .sds a.brand, .sds a.navlink { display: inline-block; }
 .sds .logo picture { display: block; width: 100%; }
 .sds .logo img { width: 100%; height: auto; }
+/* Dec 31 fixes: room above the buttons, a "coming soon" tag, the contact line, Beep full width now that Giver is short */
+.sds .label-link { margin-top: 24px; }
+.sds .soon { display: inline-block; border: 1px solid var(--violet); color: #fff; padding: 6px 12px; font-family: "Montserrat", Arial, sans-serif; font-size: 13px; font-weight: 700; line-height: 1.4; letter-spacing: 0; vertical-align: middle; }
+.sds .tagline .soon { margin-top: 6px; }
+.sds .app .copy { flex: none; }
+.sds .contact { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.sds .contact span { font-size: 15px; overflow-wrap: anywhere; }
+.sds .featured { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 801px) {
+  .sds .app .copy { display: block; columns: 2; column-gap: 48px; }
+  .sds .app .copy p { break-inside: avoid; margin-bottom: 20px; }
+}
+@media (max-width: 520px) { .sds .soon-card { flex-wrap: nowrap; } }
