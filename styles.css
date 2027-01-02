@@ -121,3 +121,4 @@ html, body { background: #000 !important; margin: 0; }
   .sds .app .copy p { break-inside: avoid; margin-bottom: 20px; }
 }
 @media (max-width: 520px) { .sds .soon-card { flex-wrap: nowrap; } }
+.sds .soon-card .active { font-size: 13px; }
